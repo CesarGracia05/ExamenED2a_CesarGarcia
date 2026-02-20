@@ -1,7 +1,10 @@
 package examen;
-public class Fecha{
-	public static boolean fechaValida = false;
-	public static boolean validarFecha(int anio, int mes, int dia){
+/* @author CésarGarcía Nombre del autor
+ * @version 1.2 Número de versión
+ */
+public class Fecha{ //clase
+	public static boolean fechaValida = false; //atributo
+	public static boolean validarFecha(int anio, int mes, int dia){ //metodo
 		fechaValida = false;
 		if ((dia>0)&&(mes>0)&&(anio>0)) {
 			if ((mes <=12)&&(dia <=31)) {	
@@ -14,6 +17,6 @@ public class Fecha{
 				}
 			}
 		}
-		return fechaValida;	
+		return fechaValida;	//@return El atributo que devuelve
 	}
 }
